@@ -34,5 +34,6 @@
   * [Replace](reference/command-reference/replace.md)
 * [Crypto Filters](reference/crypto-filters.md)
 * [Translate Language](reference/translate-language.md)
+* [Connect X (Twitter) with OAuth 2.0](reference/publish-x-oauth2.md)
 * [Change log](reference/change-log.md)
 * [Contact US](reference/contact-us.md)
