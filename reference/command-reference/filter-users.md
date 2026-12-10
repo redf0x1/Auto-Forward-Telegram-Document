@@ -1,30 +1,35 @@
 # Filter Users
 
 {% hint style="info" %}
-You can set a list of user id s to tell the bot to process messages you receive from source group only if it matches at least one of the user id's on the list.
+Control which senders' messages get forwarded from a source group using **User Whitelist** (only allow specific senders) or **User Blacklist** (block specific senders).
 
-🛑 **This feature work only for group**
+**Requires Platinum plan.** Works for group messages with visible sender info.
 {% endhint %}
 
 {% tabs %}
 {% tab title="Command" %}
-Command Arguments\
-`/filter_users ACTION LABEL LIST_USER_ID`
+Interactive menu:
+`/filter_users`
+
+CLI commands:
+- `/filter_users whitelist add <user_id_or_username>` — Allow only messages from this user
+- `/filter_users whitelist remove <user_id_or_username>` — Remove a user from the allow list
+- `/filter_users blacklist add <user_id_or_username>` — Block messages from this user
+- `/filter_users blacklist remove <user_id_or_username>` — Remove a user from the block list
 {% endtab %}
 
 {% tab title="Example" %}
 For Example
 
-➡️ This will only allow messages from user\_id **123456** to be forwarded to **TARGET\_ID** with label **user1** \
-`/filter_users add user1 123456`
+➡️ Only forward messages from user ID **123456789** (then link the rule to your task in `/filter_users`):
+`/filter_users whitelist add 123456789`
 
-➡️ This will only allow messages from user\_id **123456** or **565656** or **232323** to be forwarded to **TARGET\_ID** with label **user1** \
-`/filter_users add user1 123456,565656,232323`
+➡️ Block messages from **@spam_user**:
+`/filter_users blacklist add @spam_user`
 
-➡️ Remove list user with label **user1** \
-****`/filter_users remove user1`
+➡️ Remove **123456789** from the allow list:
+`/filter_users whitelist remove 123456789`
 
-Show all filter users list \
-****`/filter_users showall`
+To find a user's numeric Telegram ID, forward one of their messages to `@FindMyIDs_Bot` or use `/getuser`.
 {% endtab %}
 {% endtabs %}

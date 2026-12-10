@@ -18,7 +18,7 @@ Now click on **work1** so you can access the setup settings. Finally the **Setti
 * **White List:** click ➡️ if you want to Allow Whitelist feature to work on this task
 * **Filter:** click ➡️ if you want to used to filter messages by type feature to work on this task
 * **Cleaner:** click ➡️ if you want to remove text, video, photo...etc from message on this task
-* **Filter Users:** click ➡️ if you want to **Allow Whitelist users id** feature to work on this task
+* **Filter Users (Platinum plan):** click ➡️ if you want to filter messages by specific sender (User Whitelist / User Blacklist) on this task
 * **Add Header:** click it if you want add header text before every message on this task
 * **Add Footer:** click it if you want add footer text after every message on this task
 * **Reply:** check ✅ if you want to properly **process replies**\
